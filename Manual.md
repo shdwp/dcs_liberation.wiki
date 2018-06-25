@@ -53,4 +53,6 @@ You can buy units by clicking on "Buy" button, and this will take one turn to de
 
 # Operation start menu
 
-Rough approximation of the enemy forces are present at the top of the menu.
+At this menu strike groups are assembled by the player. Top displays the name of the operation and approximation of the enemy forces. "AWACS" checkbox could be enabled if you want AWACS to be available during the operation (this costs money).
+
+At the bottom list of available units with two fields - "Amount" and "Clients". Amount is amount of units to partake in the operation, and "Clients" is a number of Client slots for that unit (if you are playing solo there should be a "1" for single unit).
