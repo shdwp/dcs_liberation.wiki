@@ -5,7 +5,8 @@ At the launch you are presented with "new game" screen which features a couple o
 * Player country - self explanatory. Russia is under-tested tho.
 * Terrain - self explanatory
 * SAMs - if unchecked no SAMs will be present on the campaign, resorting to anti-aircraft artillery only
-* Multiplier - scale of the campaign. At default 1 strikegroups will vary from 4 to 8 units (CAP and CAS are separate), at 2 - 8-16, etc. This is not difficulty as your money income will be multiplied too. If you gun a private group consisting of more than 5-6 pilots you might want to raise this.
+* Midgame - start game with some of the bases already captured. Used to skip initial phase with low priority control points and derelict jets
+* Multiplier - scale of the campaign. At default 1 strikegroups will vary from 4 to 8 units (CAP and CAS are separate), at 2 - 8-16, etc. This is not difficulty as your money income will be multiplied too. If you run a private group consisting of more than 5-6 pilots you might want to raise this.
 
 # Settings menu
 
@@ -24,7 +25,7 @@ Map consists of half-circle base icons (base is considered "more important" if t
 You can click on captured bases to bring up "Base menu".
 
 List of operations displays list of operations that you can take part in. The operations are as follows:
-* Capture - capture the base. The goal of an attacker is to lower defender presence by destroying their armor and aircraft. If they overrun the counts at the operation end base will be captured
+* Capture - capture the base. The goal of an attacker is to lower defender presence by destroying their armor and aircraft. Base will be considered captured if attackers on the ground overrun the defenders
 * Intercept - intercept supply transport aircraft. Escort will also be present if there are available planes on the base. Operation will be considered successful if most of the targets are destroyed, lowering targets strength as a result
 * Naval intercept - destroy supply transport ships. Lowers target strength
 * Anti AA strike - destroy anti-aircraft units at the target base. Lowers target strength
