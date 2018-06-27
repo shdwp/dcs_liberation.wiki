@@ -22,12 +22,36 @@ Find `PLANE_LIVERY_OVERRIDES` and add a section to that. Syntax as follows:
 `Identifier` is aircraft identifier (as used troughout the file) and "LiveryName" (with double quotes) 
 is livery name as found in mission editor.
 
+## Change amount of budget provided
+
+Go to `game/game.py` and find the variables starting with `PLAYER_BUDGET`:
+* `PLAYER_BUDGET_INTIAL` is the starting amount, which will be multiplied by campaign _Multiplier_
+* `PLAYER_BUDGET_BASE` is a base value for the turn bonus, which then will be multiplied based on how many bases is captured
+* `PLAYER_BUDGET_IMPORTANCE_LOG` - base of `log` that is used to determine budget bonus multiplier.
+
+    BONUS = LOG(SUM(CAPTURED_BASE_IMPORTANCE * ITS_STRENGTH)+1, PLAYER_BUDGET_IMPORTANCE_LOG) * PLAYER_BUDGET_BASE * CAMPAIGN_MULTIPLIER
+
+## Change event occurence probabilities
+
+In the `game/game.py` file there's a variable called `EVENT_PROBABILITIES`. Events:
+* CaptureEvent - capture base
+* InterceptEvent - air intercept
+* GroundInterceptEvent - frontline CAS
+* GroundAttackEvent - destroy insurgents
+* NavalInterceptEvent - naval intercept
+* AntiAAStrikeEvent - anti-AA strike
+* InfantryTransportEvent - helicopter infantry transport
+
+First number after event name decide probability for the player (i.e. player attacking enemy), second - for enemy (enemy attacks player). Capture is *100* for player because it's always available.
+
 ## Add a unit to the campaign
 
 1. First of all, find out the correct identifier for the unit by scooping trough `pydcs` database:
-* https://github.com/pydcs/dcs/blob/master/dcs/planes.py - for planes
-* https://github.com/pydcs/dcs/blob/master/dcs/helicopters.py - for helicopters
-* https://github.com/pydcs/dcs/blob/master/dcs/vehicles.py - for vehicles (this include all of the ground vehicles)
+* `dcs/planes.py` - for planes
+* `dcs/helicopters.py` - for helicopters
+* `dcs/vehicles.py` - for vehicles (this include all of the ground vehicles)
+
+If you can't find the id of the unit it could be that the library needs update. Please refer to the **Updating pydcs**.
 
 2. Add it to the `PRICES` variable with price of your choice (it also prioritizes unit commissions to the enemy)
 
@@ -55,3 +79,8 @@ Ships:
 5. Generate a mission with the aircraft and verify that correct load out is loaded for it. If it's not - use **Change default load out for the aircraft** section of this guide to fix that.
 
 6. Delete `save` file to restart the campaign. Aircraft should be fully integrated into the campaign now.
+
+## Updating `pydcs` library
+
+1. Go to https://github.com/pydcs/dcs, download entire repository `Clone or Download`, `Download ZIP`
+2. Replace `dcs` folder of the main folder of campaign application with the one from the array
