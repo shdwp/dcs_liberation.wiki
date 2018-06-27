@@ -9,10 +9,9 @@ Find variable `PLANE_PAYLOAD_OVERRIDES` and add/change a section for the aircraf
     },
 
 where:
-
-    * `AircraftIdentifier`: identifier of aircraft (the same that is used troughout the file)
-    * "Category": (in double quotes) is one of the tasks: CAS, CAP, Intercept, Escort or "*"
-    * "PayloadName": payload as found in resources/payloads/UNIT_TYPE.lua file. Sometimes this will match payload names in the mission editor, sometimes it doesn't. You can find exact name of the payloads under `resources/payloads` folder in a `lua` file named by aircraft.
+* `AircraftIdentifier`: identifier of aircraft (the same that is used troughout the file)
+* "Category": (in double quotes) is one of the tasks: CAS, CAP, Intercept, Escort or "*"
+* "PayloadName": payload as found in resources/payloads/UNIT_TYPE.lua file. Sometimes this will match payload names in the mission editor, sometimes it doesn't. You can find exact name of the payloads under `resources/payloads` folder in a `lua` file named by aircraft.
 
 ## Change default livery for the aircraft
 
