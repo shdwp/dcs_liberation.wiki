@@ -9,6 +9,7 @@ Find variable `PLANE_PAYLOAD_OVERRIDES` and add/change a section for the aircraf
     },
 
 where:
+
     * `AircraftIdentifier`: identifier of aircraft (the same that is used troughout the file)
     * "Category": (in double quotes) is one of the tasks: CAS, CAP, Intercept, Escort or "*"
     * "PayloadName": payload as found in resources/payloads/UNIT_TYPE.lua file. Sometimes this will match payload names in the mission editor, sometimes it doesn't. You can find exact name of the payloads under `resources/payloads` folder in a `lua` file named by aircraft.
@@ -34,7 +35,7 @@ is livery name as found in mission editor.
 3. Add it to the appropriate category for `UNIT_BY_TASK`. Aircraft should be applicable for the following tasks based on `UNIT_BY_TASK` categories:
 
 Aircraft:
-* **CAP** - should be applicable for *CAP*, *Intercept* and *Escort* (meaning that you can select the aircraft in the editor and find those tasks in the dropdown `Main task` menu)
+* **CAP** - should be applicable for **CAP**, **Intercept** and **Escort** (meaning that you can select the aircraft in the editor and find those tasks in the dropdown `Main task` menu)
 * **CAS** - **CAS** and **AntiShipStrike**
 * **Transport** - the same, **Transport**
 * **AWACS** - the same, **AWACS**
