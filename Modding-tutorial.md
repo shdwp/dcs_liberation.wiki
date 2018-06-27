@@ -52,4 +52,6 @@ Ships:
 
 4. Put it in the appropriate `UNIT_BY_COUNTRY` list. This only affects the campaign, if the unit is not available for the country in the editor putting it here will still won't work.
 
-5. Generate a mission with the aircraft and verify that correct load out is loaded for it. If it's not - use **Change default load out for the aircraft** section of this guide to fix that
+5. Generate a mission with the aircraft and verify that correct load out is loaded for it. If it's not - use **Change default load out for the aircraft** section of this guide to fix that.
+
+6. Delete `save` file to restart the campaign. Aircraft should be fully integrated into the campaign now.
