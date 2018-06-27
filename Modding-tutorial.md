@@ -29,7 +29,7 @@ Go to `game/game.py` and find the variables starting with `PLAYER_BUDGET`:
 * `PLAYER_BUDGET_BASE` is a base value for the turn bonus, which then will be multiplied based on how many bases is captured
 * `PLAYER_BUDGET_IMPORTANCE_LOG` - base of `log` that is used to determine budget bonus multiplier.
 
-    BONUS = LOG(SUM(CAPTURED_BASE_IMPORTANCE * ITS_STRENGTH)+1, PLAYER_BUDGET_IMPORTANCE_LOG) * PLAYER_BUDGET_BASE * CAMPAIGN_MULTIPLIER
+`BONUS = LOG(SUM(CAPTURED_BASE_IMPORTANCE * ITS_STRENGTH)+1, PLAYER_BUDGET_IMPORTANCE_LOG) * PLAYER_BUDGET_BASE * CAMPAIGN_MULTIPLIER`
 
 ## Change event occurence probabilities
 
