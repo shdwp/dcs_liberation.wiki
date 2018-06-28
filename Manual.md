@@ -63,8 +63,8 @@ As soon as you click `Start` button mission will be generated and you're free to
 # Playing the mission
 
 Mission file will be generated to the `Missions` directory in the users *DCS* folder. Two missions will be generated:
-* `nextmission.miz` - full mission, which includes startup, departure, flying to the operation position, and the operation itself
-* `nextmission_quick.miz` - same mission, but without initial stages (you will spawn just before the action begins)
+* *liberation_nextmission.miz* - full mission, which includes startup, departure, flying to the operation position, and the operation itself
+* *liberation_nextmission_quick.miz* - same mission, but without initial stages (you will spawn just before the action begins)
 
 Next go into `Missions`, `My missions` in the DCS, load `liberation_nextmission.miz` and start it as normal. 
 
@@ -81,8 +81,8 @@ After completing the objective you may proceed with RTB at **waypoint 4**.
 
 ## Replaying the operation
 
-If you need another try at the operation, or want to skip takeoff straight ahead, it's faster to load `nextmission_quick.miz` instead. This will skip takeoff and flying to the objective, putting you already in the air and a lot closer to the objective.
+If you need another try at the operation, or want to skip takeoff straight ahead, it's faster to load *liberation_nextmission_quick.miz* instead. This will skip takeoff and flying to the objective, putting you already in the air and a lot closer to the objective.
 
 ## Submitting results
 
-To submit the mission results to the application, you have to save mission debriefing by clicking "Save debriefing", and saving the file to the user *DCS* folder (i.e. in `C:\Users\<user>\Saved Games\DCS`). It will detect the new file being added to the directory, and use it to calculate operation results and units lost. Budget money will be provided, and new events will be generated, effectively starting new turn.
+To submit the mission results to the application, you have to save mission debriefing by clicking `Save debriefing`, and saving the file to the user *DCS* folder (i.e. in *C:\Users\<user>\Saved Games\DCS*). It will detect the new file being added to the directory, and use it to calculate operation results and units lost. Budget money will be provided, and new events will be generated, effectively starting new turn.
