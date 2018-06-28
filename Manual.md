@@ -62,11 +62,11 @@ As soon as you click `Start` button mission will be generated and you're free to
 
 # Playing the mission
 
-In beta version, mission will be generated to the `build` directory in same folder as campaign application is in. Two missions will be generated:
+Mission file will be generated to the `Missions` directory in the users *DCS* folder. Two missions will be generated:
 * `nextmission.miz` - full mission, which includes startup, departure, flying to the operation position, and the operation itself
 * `nextmission_quick.miz` - same mission, but without initial stages (you will spawn just before the action begins)
 
-Next go into `Mission editor` in the DCS, and use `Open` dialog to load the `nextmission.miz`, then `Fly mission` (either from `Flight` menu or by clicking the green button on the toolbar), play mission as normal. 
+Next go into `Missions`, `My missions` in the DCS, load `liberation_nextmission.miz` and start it as normal. 
 
 ## Operation flow
 During full mission you will spawn on the airfield parking slot. If it happens that there's not enough slots for all aircraft scrambled, some of it will be spawned already in the air. You need to takeoff and proceed to waypoint **1**.
@@ -85,4 +85,4 @@ If you need another try at the operation, or want to skip takeoff straight ahead
 
 ## Submitting results
 
-To submit the mission results to the application, you have to save mission debriefing by clicking "Save debriefing", and navigating to the `build/debriefing` folder in the directory of campaign application. It will detect the new file being added to the directory, and use it to calculate operation results and units lost. Budget money will be provided, and new events will be generated, effectively starting new turn.
+To submit the mission results to the application, you have to save mission debriefing by clicking "Save debriefing", and saving the file to the user *DCS* folder (i.e. in `C:\Users\<user>\Saved Games\DCS`). It will detect the new file being added to the directory, and use it to calculate operation results and units lost. Budget money will be provided, and new events will be generated, effectively starting new turn.
