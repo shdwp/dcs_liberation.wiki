@@ -53,7 +53,7 @@ First number after event name decide probability for the player (i.e. player att
 * `dcs/helicopters.py` - for helicopters
 * `dcs/vehicles.py` - for vehicles (this include all of the ground vehicles)
 
-If you can't find the id of the unit it could be that the library needs update. Please refer to the **Updating pydcs**.
+If you can't find the id of the unit it could be that the library needs update. Please refer to the **Updating pydcs** section.
 
 2. Add it to the `PRICES` variable with price of your choice (it also prioritizes unit commissions to the enemy)
 
