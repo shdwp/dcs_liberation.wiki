@@ -1,5 +1,7 @@
 Most of the settings for the campaign are in the `game/db.py` file. There's lots of comments and you should really read them before changing anything. 
 
+Also take a note that it'd be a lot easier to change those files in editor that supports syntax highlight (like Atom, Sublime Text or Notepad++). You will spot the errors more easily and spare yourself the hassle of figuring out why the application won't start.
+
 ## Change default load out for the aircraft
 
 Find variable `PLANE_PAYLOAD_OVERRIDES` and add/change a section for the aircraft. Syntax goes as follows:
