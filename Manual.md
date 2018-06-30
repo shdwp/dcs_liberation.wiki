@@ -41,6 +41,8 @@ You can click on `>` button to the right of the operation to start it, this will
 
 `Budget` displays current amount of money and money that will be awarded on next turn (when you participate in the operation, no matter the result. Although positive outcome will grant bonuses).
 
+Game is saved automatically at the end of each turn, but only when on main screen (i.e. when you return to the campaign overview screen after operation by clicking "Okay").
+
 # Base menu
 
 In this menu all of the units that could be purchased are listed, with an options to buy new ones or sell existing. They are separated into following categories:
@@ -69,6 +71,11 @@ Mission file will be generated to the *Missions* directory in the users *DCS* fo
 Next open DCS, go to `Missions`, `My Missions`, load `liberation_nextmission.miz` and start it as normal. 
 
 ## Operation flow
+
+First thing to know is that your side bullseye on the map will always mark objective location, so if you get tangled up with what waypoint is what you can refer to it for the guidance.
+
+### Starting at airport (player attacking enemy)
+
 During full mission you will spawn on the airfield parking slot. If it happens that there's not enough slots for all aircraft scrambled, some of it will be spawned already in the air. You need to takeoff and proceed to waypoint **1**.
 
 AI aircraft will circle between **waypoint** **1** and **2** until all of the scrambled aircraft leave the airport zone (i.e. take off). Then, message _"Strikeforce is in the air, proceed with the objective"_ will be displayed at the top right corner of the screen, at which AI aircraft will proceed to **waypoint** **3**. 
@@ -77,7 +84,13 @@ AI aircraft will circle between **waypoint** **1** and **2** until all of the sc
 
 Somewhere around **80** miles to the objective, another trigger will be engaged, which will activate enemy units. You will probably notice this by a minor freeze.
 
-After completing the objective you may proceed with RTB at **waypoint 4**.
+After completing the objective you may proceed with RTB at **waypoint 4**, with **waypoint 5** as landing waypoint.
+
+### Starting in the air (enemy attacking player)
+
+During this types of operations you already start in the air. 
+* In case of enemy interception you are tasked with escorting cargo plane, so just stick to it until threats appear. You can freely ignore existing waypoints in this type since they are mostly for the AI. Last two will be RTB and landing.
+* In other cases, **waypoint 1** will direct you towards the objective, and next two will be RTB and landing.
 
 ## Replaying the operation
 
