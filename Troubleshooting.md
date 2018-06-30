@@ -5,3 +5,9 @@ If you are sure that you saved the file to the correct location, you might want 
 1. close the application and start it anew
 2. select the same event, scramble the same amount of troops, and generate the mission
 3. re-save the debriefing
+
+## Upon application startup "Save game was corrupted message is shown"
+
+Congrats, you've found a bug that crashed the game during saving progress!
+
+You could try to fix that by replacing *liberation_save* (main save file) with *liberation_save_tmp* (temporary save file preceding main one), whose are located under your user DCS directory (*C:\Users\<user>\Saved Games\DCS*).
