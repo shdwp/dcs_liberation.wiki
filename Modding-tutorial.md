@@ -46,6 +46,10 @@ In the `game/game.py` file there's a variable called `EVENT_PROBABILITIES`. Even
 
 First number after event name decide probability for the player (i.e. player attacking enemy), second - for enemy (enemy attacks player). Capture is *100* for player because it's always available.
 
+## Change unit types that are included in the campaign
+
+Go to *game/db.py* file and remove __every__ occurrence of a unit type that you want to remove from the campaign, remove the save file (*DCS/liberation_save*), and start the campaign.
+
 ## Add a unit to the campaign
 
 1. First of all, find out the correct identifier for the unit by scooping trough `pydcs` database:
