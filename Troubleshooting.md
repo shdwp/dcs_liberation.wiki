@@ -11,3 +11,7 @@ If you are sure that you saved the file to the correct location, you might want 
 Congrats, you've found a bug that crashed the game during saving progress!
 
 You could try to fix that by replacing *liberation_save* (main save file) with *liberation_save_tmp* (temporary save file preceding main one), whose are located under your user DCS directory (*C:\Users\<user>\Saved Games\DCS*).
+
+## Game doesn't load the mission (gets stuck on the loading screen)
+
+Somehow mission was incorrectly generated. Please submit bug report (and don't forget to attach the mission file in question!).
