@@ -4,6 +4,8 @@ When you submit the bug report you should include following files/information:
 * *log.txt* file, which is located in the same directory as *start.bat*
 * general description of the problem
 
+Some typical issues that could be fixed by yourself:
+
 ## I save debriefing file but nothing happens
 
 If you are sure that you saved the file to the correct location, you might want to restart the application and check whether it will help:
