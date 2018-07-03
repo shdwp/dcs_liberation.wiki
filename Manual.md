@@ -6,7 +6,7 @@ At the launch you are presented with _"new game"_ screen which features a couple
 * **Terrain** - self explanatory
 * **SAMs** - if unchecked no SAMs will be present on the campaign, resorting to anti-aircraft artillery only
 * **Mid game** - start game with some of the bases already captured. Used to skip initial phase with low priority control points and derelict jets
-* **Multiplier** - scale of the campaign. At default 1 strikegroups will vary from **4** to **8** units (CAP and CAS are separate), at **2** - **8-16**, etc. This is not difficulty as your money income will be multiplied too. If you run a private group consisting of more than 5-6 pilots you might want to raise this.
+* **Multiplier** - scale of the campaign. At default 1 strikegroups will vary from **4** to **8** units (CAP and CAS are separate), at **2** - **8** to **16**, etc. This is not difficulty as your money income will be multiplied too. If you run a private group consisting of more than 5-6 pilots you might want to raise this.
 
 # Settings menu
 
