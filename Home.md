@@ -1,14 +1,19 @@
 Welcome to the dcs_pmcliberation wiki!
 
-* [Manual](https://github.com/shdwp/dcs_pmcliberation/wiki/Manual)
+* [Installation]
+1. Download archived release. This include both application, python and it's dependencies.
+1. Unzip the archive somewhere. Path does not matter. **Application will not work** if you start it without extracting
+1. Run **start.bat**
+
+* [Manual](https://github.com/shdwp/dcs_liberation/wiki/Manual)
 
 You should start with the manual, it covers everything you need to know before playing the campaign.
 
 
-* [Troubleshooting](https://github.com/shdwp/dcs_pmcliberation/wiki/Troubleshooting)
+* [Troubleshooting](https://github.com/shdwp/dcs_liberation/wiki/Troubleshooting)
 
 You could also briefly check the troubleshooting page to get familiar with the known issues that you could probably fix by yourself.
 
-* [Modding tutorial](https://github.com/shdwp/dcs_pmcliberation/wiki/Modding-tutorial)
+* [Modding tutorial](https://github.com/shdwp/dcs_liberation/wiki/Modding-tutorial)
 
 Modding tutorial will cover how to change default loadouts, configure which planes are present in the campaign (or add new altogether) and more. Check this out if you find that something is not going for your liking, there could be a tutorial for changing that. Although be aware that it would require changing source files and could easily result in non functioning application.
