@@ -25,7 +25,7 @@ Map consists of half-circle base icons (base is considered _"more important"_ if
 You can click on captured bases to bring up _"Base menu"_.
 
 List of operations displays list of operations that you can take part in. The operations are as follows:
-* **Capture** - capture the base. The goal of an attacker is to lower defender presence by destroying their armor and aircraft. Base will be considered captured if attackers on the ground overrun the defenders
+* **Attack** - attack (and possibly capture) the base. The goal of an attacker is to lower defender presence by destroying their armor and aircraft. Base will be considered captured if attackers on the ground overrun the defenders
 * **Intercept** - intercept supply transport aircraft. Escort will also be present if there are available planes on the base. Operation will be considered successful if most of the targets are destroyed, lowering targets strength as a result
 * **Naval intercept** - destroy supply transport ships. Lowers target strength
 * **Anti AA strike** - destroy anti-aircraft units at the target base. Lowers target strength
@@ -37,7 +37,7 @@ Most of the operations could be started by both player and enemy. Special _"glob
 
 You can click on `>` button to the right of the operation to start it, this will lead to the "Operation start" menu.
 
-`Pass turn` skips the turn providing new operation opportunities (you don't get budgeted this way). Enemy operations will be ignored and this will apply their negative events (ignoring enemy capture operation will result in loosing the base).
+`Pass turn` skips the turn providing new operation opportunities (you don't get budgeted this way). Enemy operations will be ignored and this will apply their negative events (ignoring enemy base attack operation will result in loosing the base).
 
 `Budget` displays current amount of money and money that will be awarded on next turn (when you participate in the operation, no matter the result. Although positive outcome will grant bonuses).
 
