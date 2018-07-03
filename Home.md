@@ -1,5 +1,5 @@
 ## Installation
-1. Download archived release (**not source code zip**, it should be named **dcs_liberation_xx.zip**). This include both application, python and it's dependencies.
+1. Download archived release (**not source code zip**, file should be named **dcs_liberation_xx.zip**). This include both application, python and it's dependencies.
 1. Unzip the archive somewhere. Path does not matter. **Application will not work** if you start it without extracting
 1. Run **start.bat**
 
