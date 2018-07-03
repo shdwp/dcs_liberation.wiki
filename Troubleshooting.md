@@ -1,3 +1,9 @@
+When you submit the bug report you should include following files/information:
+* version of the campaign application
+* both generated mission files (under *DCS/Missions*)
+* *log.txt* file, which is located in the same directory as *start.bat*
+* general description of the problem
+
 ## I save debriefing file but nothing happens
 
 If you are sure that you saved the file to the correct location, you might want to restart the application and check whether it will help:
