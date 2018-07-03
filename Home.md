@@ -3,6 +3,7 @@
 1. Download archived release (**not source code zip**, file should be named **dcs_liberation_xx.zip**). This include both application, python and it's dependencies.
 1. Unzip the archive somewhere. Path does not matter. **Application will not work** if you start it without extracting
 1. Run **start.bat**
+1. If **"Windows protected your PC"** popup appears on your computer (windows blocks any application unknown to it), you can click on **"More info"** and **"Run anyway"**
 
 ## Tutorials
 * [Manual](https://github.com/shdwp/dcs_liberation/wiki/Manual)
