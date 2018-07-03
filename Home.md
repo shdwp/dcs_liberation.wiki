@@ -1,5 +1,5 @@
 ## Installation
-1. Install **Python 3.7** from https://www.python.org/downloads/release/python-370/
+1. Install **Python 3.7.0** from https://www.python.org/downloads/release/python-370/
 1. Download archived release (**not source code zip**, file should be named **dcs_liberation_xx.zip**). This include both application, python and it's dependencies.
 1. Unzip the archive somewhere. Path does not matter. **Application will not work** if you start it without extracting
 1. Run **start.bat**
