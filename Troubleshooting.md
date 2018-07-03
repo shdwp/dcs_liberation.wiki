@@ -1,6 +1,6 @@
 When you submit the bug report you should include following files/information:
 * version of the campaign application
-* both generated mission files (under *DCS/Missions*)
+* both generated mission files (under *Saved Games\DCS\Missions*)
 * *log.txt* file, which is located in the same directory as *start.bat*
 * general description of the problem
 
