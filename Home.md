@@ -5,6 +5,7 @@ Welcome to the dcs_pmcliberation wiki!
 1. Unzip the archive somewhere. Path does not matter. **Application will not work** if you start it without extracting
 1. Run **start.bat**
 
+## Tutorials
 * [Manual](https://github.com/shdwp/dcs_liberation/wiki/Manual)
 
 You should start with the manual, it covers everything you need to know before playing the campaign.
