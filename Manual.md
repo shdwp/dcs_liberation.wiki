@@ -19,12 +19,12 @@ Map consists of half-circle base icons (base is considered _"more important"_ if
 You can click on captured bases to bring up _"Base menu"_.
 
 List of operations displays list of operations that you can take part in. The operations are as follows:
-* **Attack** - attack (and possibly capture) the base. The goal of an attacker is to lower defender presence by destroying their armor and aircraft. Base will be considered captured if attackers on the ground overrun the defenders
+* **Attack** - attack (and possibly capture) the base. The goal of an attacker is to lower defender presence by destroying their armor and aircraft. Base will be considered captured if attackers on the ground overrun the defenders. Be advised that your flight will not attack anything until you explicitly tell them so by comms menu.
 * **Intercept** - intercept supply transport aircraft. Escort will also be present if there are available planes on the base. Operation will be considered successful if most of the targets are destroyed, lowering targets strength as a result
-* **Naval intercept** - destroy supply transport ships. Lowers target strength
-* **Anti AA strike** - destroy anti-aircraft units at the target base. Lowers target strength
-* **Destroy insurgents** - destroy vehicles of insurgents in close proximity of the friendly base. Good fit for Ka-50. Will lower base strength if ignored
-* **Frontline CAS** - help ground war by destroying a ground unit. Defender may or may not scramble interceptors to destroy the attacking CAS units. Operation will be considered successful if most of the targets are destroyed, lowering targets strength as a result
+* **Naval intercept** - destroy supply transport ships. Lowers target strength. Be advised that your flight will not attack anything until you explicitly tell them so by comms menu.
+* **Anti AA strike** - destroy anti-aircraft units at the target base. Lowers target strength. Be advised that your flight will not attack anything until you explicitly tell them so by comms menu.
+* **Destroy insurgents** - destroy vehicles of insurgents in close proximity of the friendly base. Good fit for Ka-50. Will lower base strength if ignored. Be advised that your flight will not attack anything until you explicitly tell them so by comms menu.
+* **Frontline CAS** - help ground war by destroying a ground unit. Defender may or may not scramble interceptors to destroy the attacking CAS units. Operation will be considered successful if most of the targets are destroyed, lowering targets strength as a result. Be advised that your flight will not attack anything until you explicitly tell them so by comms menu.
 * **Frontline troops transport** - helicopter operation to transport infantry troops from the base to the front line. Lowers target strength
 
 Most of the operations could be started by both player and enemy. Special _"global"_ operations are launched from aircraft carriers and will lower the strength of every base with which player is currently in conflict with.
