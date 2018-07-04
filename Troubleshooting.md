@@ -17,6 +17,10 @@ Where `<user folder>` is typically a _"C:\Users\<username>\"_.
 
 If the first one is present it will always be used. If it happens that you need to use both directories simultaneously you can still load the mission by mission editor which should let you load the mission from anywhere on the hard drive. Don't forget to choose the `DCS.openbeta` directory while saving debriefing by `Save debriefing` dialog too!
 
+## I've played first mission just fine, but the second one won't start
+
+If you host a multiplayer server it would lock the mission file so it could not be changed while it's running. For now you'd have to restart it for every mission, and later I'll figure out some workaround for it.
+
 ## I save debriefing file but nothing happens
 
 If you are sure that you saved the file to the correct location, you might want to restart the application and check whether it will help:
