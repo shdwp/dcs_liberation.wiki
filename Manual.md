@@ -8,13 +8,7 @@ At the launch you are presented with _"new game"_ screen which features a couple
 * **Mid game** - start game with some of the bases already captured. Used to skip initial phase with low priority control points and derelict jets
 * **Multiplier** - scale of the campaign. At default 1 strikegroups will vary from **4** to **8** units (CAP and CAS are separate), at **1.5** - **6** to **12**, at **2** - **8** to **16**, etc. This is not difficulty as your money income will be multiplied too. If you run a private group consisting of more than 5-6 pilots you might want to raise this.
 
-# Settings menu
-
-"Settings" menu is accessible from "Campaign overview" menu and provides following options:
-* **Player coalition skill** - skill level of the friendly units
-* **Enemy coalition skill** - skill level of the enemy units
-* **Takeoff for player group only** - when starting a mission, only player group will be placed on parking spots, while other aircraft waiting for you to takeoff already in the air
-* **Disable night missions** - self explanatory
+After the game is started and you are presented with `Campaign overview` menu you'd need to purchase the initial set of aircraft and vehicles (I'd recommend going for something cheaper while roughly matching the numbers to the adjacent enemy base) for your base and click on `Pass turn` to get them delivered. Only then you will be presented with the list of operations to participate in. 
 
 # Campaign overview menu
 
@@ -42,6 +36,14 @@ You can click on `>` button to the right of the operation to start it, this will
 `Budget` displays current amount of money and money that will be awarded on next turn (when you participate in the operation, no matter the result. Although positive outcome will grant bonuses).
 
 Game is saved automatically at the end of each turn, but only when on main screen (i.e. when you return to the campaign overview screen after operation by clicking "Okay").
+
+# Settings menu
+
+"Settings" menu is accessible from "Campaign overview" menu and provides following options:
+* **Player coalition skill** - skill level of the friendly units
+* **Enemy coalition skill** - skill level of the enemy units
+* **Takeoff for player group only** - when starting a mission, only player group will be placed on parking spots, while other aircraft waiting for you to takeoff already in the air
+* **Disable night missions** - self explanatory
 
 # Base menu
 
