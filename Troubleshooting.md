@@ -7,6 +7,14 @@ When you submit the bug report you should include following files/information:
 
 Some typical issues that could be fixed by yourself:
 
+## I can't see the missions in the `My mission` menu
+
+Campaign will use following paths to put the files in:
+* <user folder>\Saved Games\DCS.openbeta
+* <user folder>\Saved Games\DCS 
+
+If the first one is present it will always be used. If it happens that you need to use both directories simultaneously you can still load the mission by mission editor which should let you load the mission from anywhere on the hard drive. Don't forget to choose the `DCS.openbeta` directory while saving debriefing by `Save debriefing` dialog too!
+
 ## I save debriefing file but nothing happens
 
 If you are sure that you saved the file to the correct location, you might want to restart the application and check whether it will help:
