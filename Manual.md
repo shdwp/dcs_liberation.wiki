@@ -64,7 +64,7 @@ As soon as you click `Start` button mission will be generated and you're free to
 
 # Playing the mission
 
-Mission file will be generated to the *Missions* directory in the users *DCS* folder (this could be either *Saved Games\DCS* or *Saved Games\DCS.openbeta*. Two missions will be generated:
+Mission file will be generated to the *Missions* directory in the users *DCS* folder (this could be either *Saved Games\DCS* or *Saved Games\DCS.openbeta*). Two missions will be generated:
 * *liberation_nextmission.miz* - full mission, which includes startup, departure, flying to the operation position, and the operation itself
 * *liberation_nextmission_quick.miz* - same mission, but without initial stages (you will spawn just before the action begins)
 
