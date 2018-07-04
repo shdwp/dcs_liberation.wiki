@@ -64,7 +64,7 @@ As soon as you click `Start` button mission will be generated and you're free to
 
 # Playing the mission
 
-Mission file will be generated to the *Missions* directory in the users *DCS* folder. Two missions will be generated:
+Mission file will be generated to the *Missions* directory in the users *DCS* folder (this could be either *Saved Games\DCS* or *Saved Games\DCS.openbeta*. Two missions will be generated:
 * *liberation_nextmission.miz* - full mission, which includes startup, departure, flying to the operation position, and the operation itself
 * *liberation_nextmission_quick.miz* - same mission, but without initial stages (you will spawn just before the action begins)
 
@@ -98,9 +98,9 @@ If you need another try at the operation, or want to skip takeoff straight ahead
 
 ## Submitting results
 
-To submit the mission results to the application, you **have to save mission debriefing** (you absolutely have to, if you forget this you'll have to play the mission again!) by clicking `Save debriefing`, and save the file to the *DCS\liberation_debriefings* folder (i.e. in *C:\Users\<user>\Saved Games\DCS\liberation_debriefings\debriefing.log*). It will detect the new or modified file (you can use one file and overwrite it each time) being added to the directory, and use it to calculate operation results and units lost. Budget money will be provided, and new events will be generated, effectively starting new turn. Now you can minimize the DCS and select new operation from the campaign application.
+To submit the mission results to the application, you **have to save mission debriefing** (you absolutely have to, if you forget this you'll have to play the mission again!) by clicking `Save debriefing`, and save the file to the *DCS[.openbeta]\liberation_debriefings* folder (i.e. in *C:\Users\<user>\Saved Games\DCS[.openbeta]\liberation_debriefings\debriefing.log*). It will detect the new or modified file (you can use one file and overwrite it each time) being added to the directory, and use it to calculate operation results and units lost. Budget money will be provided, and new events will be generated, effectively starting new turn. Now you can minimize the DCS and select new operation from the campaign application.
 
 
 ## Clearing the progress and starting a new game
 
-To do this you'll have to close the application, delete *DCS\liberation_save* and *DCS\liberation_save_tmp*, and start it anew. `New game` dialog should open up.
+To do this you'll have to close the application, delete *DCS[.openbeta]\liberation_save* and *DCS[.openbeta]\liberation_save_tmp*, and start it anew. `New game` dialog should open up.
