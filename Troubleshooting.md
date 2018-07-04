@@ -10,8 +10,10 @@ Some typical issues that could be fixed by yourself:
 ## I can't see the missions in the `My mission` menu
 
 Campaign will use following paths to put the files in:
-* <user folder>\Saved Games\DCS.openbeta
-* <user folder>\Saved Games\DCS 
+* _<user folder>\Saved Games\DCS.openbeta_
+* _<user folder>\Saved Games\DCS_
+
+Where `<user folder>` is typically a _"C:\Users\<username>\"_.
 
 If the first one is present it will always be used. If it happens that you need to use both directories simultaneously you can still load the mission by mission editor which should let you load the mission from anywhere on the hard drive. Don't forget to choose the `DCS.openbeta` directory while saving debriefing by `Save debriefing` dialog too!
 
