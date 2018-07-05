@@ -17,10 +17,6 @@ Where `<user folder>` is typically a _"C:\Users\<username>\"_.
 
 If the first one is present it will always be used. If it happens that you need to use both directories simultaneously you can still load the mission by mission editor which should let you load the mission from anywhere on the hard drive. Don't forget to choose the `DCS.openbeta` directory while saving debriefing by `Save debriefing` dialog too!
 
-## Multiplayer mission won't let me pass Slots selection screen
-
-Until I fix the issue, loading mission in the multiplayer for the coop could be fixed by opening it in the Mission Editor and re-saving it. This has to be done for every generated mission. That way multiplayer won't get stuck on slots selection screen.
-
 ## I've played first mission just fine, but the second one won't start
 
 If you host a multiplayer server it would lock the mission file so it could not be changed while it's running. For now you'd have to restart it for every mission, and later I'll figure out some workaround for it.
@@ -42,3 +38,5 @@ You could try to fix that by replacing *liberation_save* (main save file) with *
 ## Game doesn't load the mission (gets stuck on the loading screen)
 
 Somehow mission was incorrectly generated. Please submit bug report (and don't forget to attach the mission file in question!).
+
+### If you issue is still haven't been resolved please submit a bug report either here on GitHub or at DCS forums thread (https://forums.eagle.ru/showthread.php?t=214834)!
