@@ -103,11 +103,8 @@ If you need another try at the operation, or want to skip takeoff straight ahead
 ### Single player 
 To submit the mission results to the application, you **have to save mission debriefing** (you absolutely have to, if you forget this you'll have to play the mission again!) by clicking `Save debriefing` (not `Save track`!), and save the file to the *Saved Games\DCS[.openbeta]\liberation_debriefings* folder (i.e. in *C:\Users\USER\Saved Games\DCS[.openbeta]\liberation_debriefings\debriefing.log*). 
 
-Application will detect the new or modified file (you can use one file and overwrite it each time) being added to the directory, and use it to calculate operation results and units lost. Budget money will be provided, and new events will be generated, effectively starting new turn. Now you can minimize the DCS and select new operation from the campaign application.
-
 ### Multiplayer
-**Sorry, multiplayer is not not working at the moment.**
-After you complete the mission shutdown the server and locate *debrief.log* file which was saved automatically to the **Saved Games\DCS[.openbeta]\Logs** by DCS itself. Copy the file to the *Saved Games\DCS[.openbeta]\liberation_debriefings* folder (i.e. in *C:\Users\USER\Saved Games\DCS[.openbeta]\liberation_debriefings\debriefing.log*). 
+After you complete the mission, you should go into the slots selectio screen and reload the mission again. **If you don't do this DCS will not generate correct debriefing!** Locate *debrief.log* file which was saved automatically to the **Saved Games\DCS[.openbeta]\Logs**. Copy the file to the *Saved Games\DCS[.openbeta]\liberation_debriefings* folder (i.e. in *C:\Users\USER\Saved Games\DCS[.openbeta]\liberation_debriefings\debriefing.log*). 
 
 Application will detect the new or modified file (you can use one file and overwrite it each time) being added to the directory, and use it to calculate operation results and units lost. Budget money will be provided, and new events will be generated, effectively starting new turn. Now you can minimize the DCS and select new operation from the campaign application.
 
