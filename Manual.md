@@ -59,7 +59,7 @@ You can buy units by clicking on `Buy` button, and this will take one turn to de
 
 # Operation start menu
 
-At this menu strike groups are assembled by the player. Top displays the name of the operation and approximation of the enemy forces. `AWACS` checkbox could be enabled if you want AWACS (on default **124 MHz AM**) to be available during the operation (this costs money).
+At this menu strike groups are assembled by the player. Top displays the name of the operation and approximation of the enemy forces. `AWACS` checkbox could be enabled if you want AWACS (on **251 MHz AM**) to be available during the operation (this costs money). Tanker will be available all times around starting base (on **140 MHz AM**).
 
 At the bottom list of available units with two fields - `Amount` and `Clients`. Amount is amount of units to partake in the operation, and `Clients` is a number of Client slots for that unit (if you are playing solo there should be a _"1"_ for single _"Player"_ slot).
 
