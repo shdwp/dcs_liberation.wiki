@@ -1,8 +1,6 @@
-When you submit the bug report you should close the application (other way logs won't be available) and include following files/information:
-* version of the campaign application
+When you submit the bug report you should include following files/information:
+* full text from the error screen field
 * **both** generated mission files (under *Saved Games\DCS\Missions*)
-* **log.txt** file, which is located in the same directory as *start.bat*
-* name of the operation you try to commence and amount of units you scramble
 * general description of the problem
 
 Some typical issues that could be fixed by yourself:
