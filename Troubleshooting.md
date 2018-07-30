@@ -5,7 +5,7 @@ When you submit the bug report you should include following files/information:
 
 Some typical issues that could be fixed by yourself:
 
-## My "Saved Games" is on the different drive, so application won't generate any missions!
+## My *"Saved Games"* is on the different drive, so application won't generate any missions!
 
 If it happens that your user profile directory is on one drive, and *Saved Games* is on the other, you could edit the `start.bat` file to point to correct path. Replace `%UserProfile%` with parent folder for *Saved Games*, 
 i.e., if your DCS folder is *D:\Saved Games\DCS* your `start.bat` should look like this:
