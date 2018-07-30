@@ -5,6 +5,13 @@ When you submit the bug report you should include following files/information:
 
 Some typical issues that could be fixed by yourself:
 
+## My "Saved Games" is on the different drive, so application won't generate any missions!
+
+If it happens that your user profile directory is on one drive, and *Saved Games* is on the other, you could edit the `start.bat` file to point to correct path. Replace `%UserProfile%` with parent folder for *Saved Games*, 
+i.e., if your DCS folder is *D:\Saved Games\DCS* your `start.bat` should look like this:
+
+    py.exe __init__.py "D:\"
+
 ## I can't see the missions in the `My mission` menu
 
 Campaign will use following paths to put the files in:
@@ -18,14 +25,6 @@ If the first one is present it will always be used. If it happens that you need 
 ## I've played first mission just fine, but the second one won't start
 
 If you host a multiplayer server it would lock the mission file so it could not be changed while it's running. For now you'd have to restart it for every mission, and later I'll figure out some workaround for it.
-
-## I save debriefing file but nothing happens
-
-If you are sure that you saved the file to the correct location, you might want to restart the application and check whether it will help:
-
-1. close the application and start it anew
-2. select the same event, scramble the same amount of troops, and generate the mission
-3. re-save the debriefing
 
 ## Upon application startup "Save game was corrupted message is shown"
 
