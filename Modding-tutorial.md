@@ -35,16 +35,7 @@ Go to `game\game.py` and find the variables starting with `PLAYER_BUDGET`:
 
 ## Change event occurence probabilities
 
-In the `game\game.py` file there's a variable called `EVENT_PROBABILITIES`. Events:
-* CaptureEvent - capture base
-* InterceptEvent - air intercept
-* GroundInterceptEvent - frontline CAS
-* GroundAttackEvent - destroy insurgents
-* NavalInterceptEvent - naval intercept
-* AntiAAStrikeEvent - anti-AA strike
-* InfantryTransportEvent - helicopter infantry transport
-
-First number after event name decide probability for the player (i.e. player attacking enemy), second - for enemy (enemy attacks player). Capture is *100* for player because it's always available.
+In the `game\game.py` file there's a variable called `EVENT_PROBABILITIES`. First number after event name decide probability for the player (i.e. player attacking enemy), second - for enemy (enemy attacks player). Capture is *100* for player because it's always available.
 
 ## Change unit types that are included in the campaign
 
