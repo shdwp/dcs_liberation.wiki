@@ -10,7 +10,13 @@ Some typical issues that could be fixed by yourself:
 If it happens that your user profile directory is on one drive, and *Saved Games* is on the other, you could edit the `start.bat` file to point to correct path. Replace `%UserProfile%` with parent folder for *Saved Games*, 
 i.e., if your DCS folder is `D:\Saved Games\DCS` your `start.bat` should look like this:
 
-    py.exe __init__.py "D:\"
+    py.exe __init__.py "D:\" "1.x.x"
+
+## I have both *DCS* and *DCS.openbeta* user data folders and want to use *DCS*
+
+By default application will use the *DCS.openbeta* if it exists. To change that edit the *start.bat* file adding the `--force-stable-DCS` to the end of the file:
+
+    py.exe __init__.py "%UserProfile%" "1.x.x" --force-stable-DCS
 
 ## I can't see the missions in the `My mission` menu
 
