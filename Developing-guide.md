@@ -8,6 +8,10 @@
 
 And, finally, to actually run application from source files, you would need to execute "__init__.py" and provide two arguments: User profile directory location (usually %UserProfile%) and application version (for the logs and save compatibility check) and `--stdout` (so that debug output would go into console).
 
+### Notice
+
+Code is pretty badly written and poorly documented, so, sorry for that in advance.
+
 ### Supported arguments:
 * `--stdout` - console output, no exception handler
 * `--force-stable-DCS` - force using `DCS` instead of `DCS.openbeta`
