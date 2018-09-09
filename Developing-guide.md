@@ -10,7 +10,7 @@ And, finally, to actually run application from source files, you would need to e
 
 ### Notice
 
-Code is pretty badly written and poorly documented, so, sorry for that in advance.
+Code is written pretty badly and poorly documented, so, sorry for that in advance.
 
 ### Supported arguments:
 * `--stdout` - console output, no exception handler
