@@ -1,4 +1,7 @@
-### How to run it:
+### Notice
+Code is written pretty badly and poorly documented, so, sorry for that in advance.
+
+### How to:
 1. Clone the repository
 1. Fetch submodules
 1. Verify directory links:
@@ -7,10 +10,6 @@
 1. Copy DCS loadout files from `DCSWorld\MissionEditor\data\scripts\UnitPayloads` to `./resources/payloads`
 
 And, finally, to actually run application from source files, you would need to execute "__init__.py" and provide two arguments: User profile directory location (usually %UserProfile%) and application version (for the logs and save compatibility check) and `--stdout` (so that debug output would go into console).
-
-### Notice
-
-Code is written pretty badly and poorly documented, so, sorry for that in advance.
 
 ### Supported arguments:
 * `--stdout` - console output, no exception handler
