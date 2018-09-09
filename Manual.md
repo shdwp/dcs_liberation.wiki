@@ -60,9 +60,11 @@ You can buy units by clicking on `Buy` button, and this will take one turn to de
 
 # Operation start menu
 
-At this menu strike groups are assembled by the player. Top displays the name of the operation and approximation of the enemy forces. `AWACS` checkbox could be enabled if you want AWACS to be available during the operation (this costs money). Tanker will be available all times around starting base.
+At this menu strike groups are assembled by the player. Top displays the name of the operation and approximation of the enemy forces.
 
-At the bottom list of available units with two fields - `Amount` and `Clients`. Amount is amount of units to partake in the operation, and `Clients` is a number of Client slots for that unit (if you are playing solo there should be a _"1"_ for single _"Player"_ slot).
+Next, flights are listed. You should assign appropriate aircraft to appropriate flight. There are two columns - `Amount` and `Clients`. Amount is amount of units to partake in the operation, and `Clients` is a number of Client slots for that unit (if you are playing solo there should be a _"1"_ for single _"Player"_ slot). Keep in mind that if the plane doesn't support the role you've assigned it to it would spawn without ordinance.
+
+At the very bottom there's `AWACS` checkbox, that could be enabled if you want AWACS to be available during the operation (this costs money). Tanker will be available all times around starting base.
 
 As soon as you click `Start` button mission will be generated and you're free to play it.
 
