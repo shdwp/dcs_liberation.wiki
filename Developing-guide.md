@@ -20,5 +20,5 @@ And, finally, to actually run application from source files, you would need to e
 * `miz_diff.py` - debugging tool to compare two lua `mission` files (from `.miz` files).
 * `mkrelease.py` - zip up everything into release bundle. Contrary to other tools must be run from the root directory
 
-### Other resource files:
+### Other `resources` files:
 * `default_options.lua` - default `options` file for missions
