@@ -1,4 +1,4 @@
-## How to run it:
+### How to run it:
 1. Clone the repository
 1. Fetch submodules
 1. Verify directory links:
@@ -8,12 +8,12 @@
 
 And, finally, to actually run application from source files, you would need to execute "__init__.py" and provide two arguments: User profile directory location (usually %UserProfile%) and application version (for the logs and save compatibility check) and `--stdout` (so that debug output would go into console).
 
-## Supported arguments:
+### Supported arguments:
 * `--stdout` - console output, no exception handler
 * `--force-stable-DCS` - force using `DCS` instead of `DCS.openbeta`
 * `--ignore-save` - don't load saved game on startup
 
-## Tools in `resources/tools`:
+### Tools in `resources/tools`:
 * `generate_goundobjectsmap.py` - will generate enemy ground assets map from `cau|gulf_groundobjects.miz` and save them to `../cau|gulf_groundobjects.p`. Those static groups and AA units are used to populate the territory with enemy infrastructure and as a targets in strike type of missions. Only a handful of statics are supported.
 * `generate_landmap.py` - will generate landmap polygons from `cau|gulf_terrain.miz` and save them to `../cau|gulflandmap.p". Polygons are constructed from USA units in the mission files, first being a overall landmap, and others are exclusion zones (like lakes and whatnot). Used to determine units placement (so ground vehicles won't end up in a sea or lake)
 * `generate_loadout_check.py` - will generate `loadout_check.miz` mission, which would contain all supported planes in all possible configurations. Used to verify that each plane have correct ordinance
