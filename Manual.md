@@ -84,13 +84,13 @@ First thing to know is that your side bullseye on the map will always mark objec
 
 During full mission you will spawn on the airfield parking slot. If it happens that there's not enough slots for all aircraft scrambled, some of it will be spawned already in the air. You need to takeoff and proceed to waypoint **1**.
 
-AI aircraft will circle between **waypoint** **1** and **2** until all of the scrambled aircraft leave the airport zone (i.e. take off). Then, message _"Strikeforce is in the air, proceed with the objective"_ will be displayed at the top right corner of the screen, at which AI aircraft will proceed to **waypoint** **3**. 
+AI aircraft will circle around airport until all of the scrambled aircraft leave the airport zone (i.e. take off). Then, message _"Strikeforce is in the air, proceed with the objective"_ will be displayed at the top right corner of the screen, at which AI aircraft will proceed to first objective waypoint.
 
-**Waypoint** **3** usually marks conflict location, be it enemy base or location of enemy units to intercept. Be advised that in _Capture_ operations **CAP** aircraft should escort **CAS** at **waypoint 3**, so just follow the **CAS** group until you detect enemy contacts.
+For players **Waypoint** **1** usually marks conflict location, be it enemy base or location of enemy units to intercept. Be advised that in _Capture_ operations **CAP** aircraft should escort **CAS** to **waypoint 1**, so just follow the **CAS** group until you detect enemy contacts.
 
 Somewhere around **80** miles to the objective, another trigger will be engaged, which will activate enemy units. You will probably notice this by a minor freeze.
 
-After completing the objective you may proceed with RTB at **waypoint 4**, with **waypoint 5** as landing waypoint.
+After completing the objective you may proceed with RTB at next-to-last waypoint, with the very last ** as landing waypoint.
 
 ### Starting in the air (enemy attacking player)
 
