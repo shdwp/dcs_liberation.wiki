@@ -90,7 +90,7 @@ For players **Waypoint** **1** usually marks conflict location, be it enemy base
 
 Somewhere around **80** miles to the objective, another trigger will be engaged, which will activate enemy units. You will probably notice this by a minor freeze.
 
-After completing the objective you may proceed with RTB at next-to-last waypoint, with the very last ** as landing waypoint.
+After completing the objective you may proceed with RTB at next-to-last waypoint, while the very last one is landing waypoint.
 
 ### Starting in the air (enemy attacking player)
 
