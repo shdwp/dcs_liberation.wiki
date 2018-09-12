@@ -1,3 +1,5 @@
+# Development
+
 ### Notice
 Code is written pretty badly and poorly documented, so, sorry for that in advance.
 
@@ -25,3 +27,13 @@ And, finally, to actually run application from source files, you would need to e
 
 ### Other `resources` files:
 * `default_options.lua` - default `options` file for missions
+
+## Ground object (strike targets) placement guide
+Strike targets (both ground assets and AA) are placed in `resources/tools/cau|gulf_groundobjects.miz`. They are combined into groups of the same type.
+
+### AA
+Any AA unit that will be placed on red side will work as AA placement location. Type doesn't matter, since it would be replaced with appropriate type on mission generation.
+
+# Ground assets
+Ground assets are placed as static objects, preserving position and heading. Units of the same category will group into single strike objective, if they're no more than 2000 meters apart.
+
