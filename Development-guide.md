@@ -26,14 +26,19 @@ And, finally, to actually run application from source files, you would need to e
 * `mkrelease.py` - zip up everything into release bundle. Contrary to other tools must be run from the root directory
 
 ### Other `resources` files:
-* `default_options.lua` - default `options` file for missions
+* `default_options.lua` - default `options` file for missions. 
 
 ## Ground object (strike targets) placement guide
-Strike targets (both ground assets and AA) are placed in `resources/tools/cau|gulf_groundobjects.miz`. They are combined into groups of the same type.
+Strike targets (both ground assets and AA) are placed in `resources/tools/cau|gulf_groundobjects.miz`. 
 
-### AA
-Any AA unit that will be placed on red side will work as AA placement location. Type doesn't matter, since it would be replaced with appropriate type on mission generation.
+Objects are grouped together into single strike objective, if they're less than 2km apart. Strike objectives itself will be assigned to closest control point from the map perspective. Type of the strike objective will be determined by the types of units that are in the group. It's important that particular event would only be a part of one type of objective, for example, "Structures/FARP Tent" is assigned as a part of "FARP" strike objective category, so it should only be used with other "FARP" category objects for them to form a complete strike objective (else it'd result in objectives of both types generated at the same location). 
 
-# Ground assets
-Ground assets are placed as static objects, preserving position and heading. Units of the same category will group into single strike objective, if they're no more than 2000 meters apart.
-
+Categories go as following:
+* AA: any AA unit (it'd be replaced with correct one on mission generation)
+* Power: "Structures/Workshop A"
+* Warehouse: "Structures/Warehouse"
+* Fuel: "Warehouses/Tank"
+* Ammo: "Warehouses/Ammunition depot"
+* FARP: "Structures/FARP Tent"
+* Comms: "Structures/TV tower", "Structures/Comms tower"
+* Oil: "Structures/Oil platform"
