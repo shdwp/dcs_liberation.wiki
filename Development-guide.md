@@ -27,22 +27,3 @@ And, finally, to actually run application from source files, you would need to e
 
 ### Other `resources` files:
 * `default_options.lua` - default `options` file for missions. 
-
-## Ground object (strike targets) placement guide
-Template map for strike targets (both ground assets and AA) are located at `resources/tools/cau|gulf_groundobjects.miz`. 
-
-Objects are grouped together into single strike objective, if they're less than **2km** apart. Strike objectives itself will be assigned to closest control point from the map perspective. Type of the strike objective will be determined by the types of units that are in the group. It's important that particular event would only be a part of one type of objective, for example, _"Structures/FARP Tent"_ is assigned as a part of _"FARP" _strike objective category, so it should only be used with other _"FARP"_ category objects for them to form a complete strike objective (else it'd result in objectives of both types generated at the same location). 
-
-Categories go as following:
-* **AA**: any AA unit (it'd be replaced with correct one on mission generation)
-* **Power**: "Structures/Workshop A"
-* **Warehouse**: "Structures/Warehouse"
-* **Fuel**: "Warehouses/Tank"
-* **Ammo**: "Warehouses/Ammunition depot"
-* **FARP**: "Structures/FARP Tent"
-* **Comms**: "Structures/TV tower", "Structures/Comms tower"
-* **Oil**: "Structures/Oil platform"
-
-### Generating the resource file
-
-Running the `resources/tools/generate_groundobjectsmap.py` would read both`X_groundobjects.miz` missions and generate `resources/x_groundobjects.p` file, which would be used directly by application. After that start a new save, and it should be up do date (check `--ignore-save` in Arguments section).
