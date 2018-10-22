@@ -10,6 +10,9 @@
 
 You should start with the manual, it covers everything you need to know before playing the campaign.
 
+* [Strike objectives reference images](https://imgur.com/a/vCSHa9f)
+
+If you can't find the strike objective you can see here how it's supposed to look.
 
 * [Troubleshooting](https://github.com/shdwp/dcs_liberation/wiki/Troubleshooting)
 
