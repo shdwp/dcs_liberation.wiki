@@ -10,10 +10,15 @@ Code is written pretty badly and poorly documented, so, sorry for that in advanc
   1. `./dcs` should point to `./submodules/dcs`
   1. `./resources/tools/dcs` should point to `./submodules/dcs`
 1. Copy DCS loadout files from release bundle `./resources/payloads` (originally they were scattered around DCS folder)
+1. Check out `develop` branch. 
 
 And, finally, to actually run application from source files, you would need to execute `__init__.py` and provide two arguments: User profile directory location (usually %UserProfile%) and application version (for the logs and save compatibility check) and `--stdout` (so that debug output would go into console).
 
-### Supported arguments:
+### Required arguments:
+* Saved Games path. Usually `%UserProfile%\Saved Games`
+* Version string. For the development use `dev`
+
+### Supported options:
 * `--stdout` - console output, no exception handler
 * `--force-stable-DCS` - force using `DCS` instead of `DCS.openbeta`
 * `--ignore-save` - don't load saved game on startup
