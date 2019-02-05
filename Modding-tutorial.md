@@ -50,6 +50,8 @@ Go to *game\db.py* file and remove __every__ occurrence of a unit type that you 
 
 If you can't find the id of the unit it could be that the library needs update. Please refer to the **Updating pydcs** section.
 
+1. Open the `game\db.py` file
+
 2. Add it to the `PRICES` variable with price of your choice (it also prioritizes unit commissions to the enemy)
 
 3. Add it to the appropriate category for `UNIT_BY_TASK`. Aircraft should be applicable for the following tasks based on `UNIT_BY_TASK` categories:
