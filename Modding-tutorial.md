@@ -52,9 +52,9 @@ If you can't find the id of the unit it could be that the library needs update. 
 
 1. Open the `game\db.py` file
 
-2. Add it to the `PRICES` variable with price of your choice (it also prioritizes unit commissions to the enemy)
+1. Add it to the `PRICES` variable with price of your choice (it also prioritizes unit commissions to the enemy)
 
-3. Add it to the appropriate category for `UNIT_BY_TASK`. Aircraft should be applicable for the following tasks based on `UNIT_BY_TASK` categories:
+1. Add it to the appropriate category for `UNIT_BY_TASK`. Aircraft should be applicable for the following tasks based on `UNIT_BY_TASK` categories:
 
 Aircraft:
 * **CAP** - should be applicable for **CAP**, **Intercept** and **Escort** (meaning that you can select the aircraft in the editor and find those tasks in the dropdown `Main task` menu)
@@ -73,11 +73,11 @@ Ships:
 * **Carriage** - aircraft carriers. Only first one for the country will be used
 * **CargoTransportation** - transport ships
 
-4. Put it in the appropriate `UNIT_BY_COUNTRY` list. This only affects the campaign, if the unit is not available for the country in the editor putting it here will still won't work.
+1. Put it in the appropriate `UNIT_BY_COUNTRY` list. This only affects the campaign, if the unit is not available for the country in the editor putting it here will still won't work.
 
-5. Generate a mission with the aircraft and verify that correct load out is loaded for it. If it's not - use **Change default load out for the aircraft** section of this guide to fix that.
+1. Generate a mission with the aircraft and verify that correct load out is loaded for it. If it's not - use **Change default load out for the aircraft** section of this guide to fix that.
 
-6. Delete `save` file to restart the campaign. Aircraft should be fully integrated into the campaign now.
+1. Delete `save` file to restart the campaign. Aircraft should be fully integrated into the campaign now.
 
 ## Updating `pydcs` library
 
