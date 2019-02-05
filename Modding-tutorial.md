@@ -73,11 +73,11 @@ Ships:
 * **Carriage** - aircraft carriers. Only first one for the country will be used
 * **CargoTransportation** - transport ships
 
-1. Put it in the appropriate `UNIT_BY_COUNTRY` list. This only affects the campaign, if the unit is not available for the country in the editor putting it here will still won't work.
+4. Put it in the appropriate `UNIT_BY_COUNTRY` list. This only affects the campaign, if the unit is not available for the country in the editor putting it here will still won't work.
 
-1. Generate a mission with the aircraft and verify that correct load out is loaded for it. If it's not - use **Change default load out for the aircraft** section of this guide to fix that.
+4. Generate a mission with the aircraft and verify that correct load out is loaded for it. If it's not - use **Change default load out for the aircraft** section of this guide to fix that.
 
-1. Delete `save` file to restart the campaign. Aircraft should be fully integrated into the campaign now.
+4. Delete `save` file to restart the campaign. Aircraft should be fully integrated into the campaign now.
 
 ## Updating `pydcs` library
 
