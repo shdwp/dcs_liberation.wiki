@@ -2,7 +2,7 @@
 
 At the launch you are presented with _"new game"_ screen which features a couple of options. Those can't be changed after campaign is started.
 
-* **Player country** - self explanatory. Russia is under-tested tho.
+* **Player side** - self explanatory. Russia is under-tested tho.
 * **Terrain** - self explanatory
 * **SAMs** - if unchecked no SAMs will be present on the campaign, resorting to anti-aircraft artillery only
 * **Mid game** - start game with some of the bases already captured. Used to skip initial phase with low priority control points and derelict jets
@@ -12,7 +12,7 @@ After the game is started and you are presented with `Campaign overview` menu yo
 
 # Campaign overview menu
 
-At this screen you are presented with campaign map and list of operations at the current turn.
+At this screen you are presented with campaign map and list of operations at the current turn. You can drag the map with right mouse button.
 
 Map consists of half-circle base icons (base is considered _"more important"_ if the circle is bigger; the drawn segment will grow smaller as you lower the _"strength"_ of the base), their names, and amount of units available to them (_AIRCRAFT/ARMOR/AA_). _"importance"_ of the base decide how much funding they will get (so there will be more and better units), and _"strength"_ is base ability to assemble strike teams. _"weakened"_ base will attack less and scramble less aircraft to counter your attacks. There are also a number of aircraft carriers from which you could start special _"global"_ operations. 
 
@@ -20,17 +20,14 @@ You can click on captured bases to bring up _"Base menu"_.
 
 List of operations displays list of operations that you can take part in. The operations are as follows:
 * **Base attack** - attack (and possibly capture) the base. The goal of an attacker is to lower defender presence by destroying their armor and aircraft. Base will be considered captured if attackers on the ground overrun the defenders. Be advised that your flight will not attack anything until you explicitly tell them so by comms menu.
-* **Frontline attack** - attack with ground units, providing support as CAS. Operation will be considered successful if total number of enemy units will be lower than your own by a factor of 1.5 (i.e. with 12 units from both sides, enemy forces need to be reduced to at least 8), meaning that you (and, probably, your wingmans) should concentrate on destroying the enemy units. Target base strength will be lowered as a result. Be advised that your flight will not attack anything until you explicitly tell them so by comms menu.
-* **Frontline CAP** - attack with ground units, providing support as CAP. Enemy will scramble its CAS and your task is to intercept it. Operation will be considered successful if total number of friendly units will be lower than enemy by at least a factor of 0.8 (i.e. with 12 units from both sides, there should be at least 8 friendly units alive), lowering targets strength as a result.
-* **Strike** - strike operation, in which you destroy enemy ground assets in the region. Each of them would be loaded as a waypoint into your flight, starting with the closest one. Each destroyed building or vehicle will lower control points strength (use the [reference images](https://imgur.com/a/vCSHa9f) if you can't find the target).
-* **Frontline troops transport** - helicopter operation to transport infantry troops from the base to the front line. Lowers target strength. Units need to hear you to give the order to board the heli, if the comms menu doesn't show up you might want to try with "Easy comms" enabled
+* **Frontline attack** - attack with ground units, providing support as CAS and CAP. Operation will be considered successful if total number of enemy units will be lower than your own by a factor of 1.5 (i.e. with 12 units from both sides, enemy forces need to be reduced to at least 8), meaning that you (and, probably, your wingmans) should concentrate on destroying the enemy units. Target base strength will be lowered as a result. Be advised that your flight will not attack anything until you explicitly tell them so by comms menu.
+* **Strike** - strike operation, in which you destroy enemy ground assets in the region. Each of them would be loaded as a waypoint into your flight, starting with the closest one. Each destroyed building or vehicle will lower control points strength (use the [reference images](https://imgur.com/a/vCSHa9f) if you can't find the target). Additional flights could be assembled - Escort will follow either SEAD or Strike group, and SEAD (AI only) will go over AA sites to destroy them.
 * **Intercept** - intercept supply transport aircraft. Escort will also be present if there are available planes on the base. Operation will be considered successful if most of the targets are destroyed, lowering targets strength as a result
 * **Naval intercept** - destroy supply transport ships. Lowers target strength. Be advised that your flight will not attack anything until you explicitly tell them so by comms menu.
 * **Destroy insurgents** - destroy vehicles of insurgents in close proximity of the friendly base. Good fit for Ka-50. Will lower base strength if ignored. Be advised that your flight will not attack anything until you explicitly tell them so by comms menu.
+* **Convoy strike** - intercept enemy convoy. Convoy departs from frontline and arrives at flight first waypoint. Destroy most of the vehicles to succeed the mission.
 
-Most of the operations could be started by both player and enemy. Special _"global"_ operations are launched from aircraft carriers and will lower the strength of every base with which player is currently in conflict with.
-
-You can click on `>` button to the right of the operation to start it, this will lead to the "Operation start" menu.
+Click on the mission icon, then click on the airbase or carrier you want to start it with. Some of the frontline operations (like frontline attack or convoy strike) will start at FARP closer to the destination if you select a helo flight instead of fixed wing.
 
 `Pass turn` skips the turn providing new operation opportunities (you don't get budgeted this way). Enemy operations will be ignored and this will apply their negative events (ignoring enemy base attack operation will result in loosing the base).
 
@@ -38,13 +35,12 @@ You can click on `>` button to the right of the operation to start it, this will
 
 Game is saved automatically at the end of each turn, but only when on main screen (i.e. when you return to the campaign overview screen after operation by clicking "Okay").
 
-# Settings menu
+# Configuration menu
 
-"Settings" menu is accessible from "Campaign overview" menu and provides following options:
-* **Player coalition skill** - skill level of the friendly units
-* **Enemy coalition skill** - skill level of the enemy units
+"Configuration" menu is accessible from "Campaign overview" window. Most of the options are pretty self explanatory.
+
 * **Takeoff for player group only** - when starting a mission, only player group will be placed on parking spots, while other aircraft waiting for you to takeoff already in the air
-* **Disable night missions** - self explanatory
+* **Disable night missions** - disables night missions. Sunrise and sunset ones will still be present.
 
 # Base menu
 
@@ -104,13 +100,9 @@ If you need another try at the operation, or want to skip takeoff straight ahead
 ## Submitting results
 
 ### Single player 
-To submit the mission results to the application, you **have to save mission debriefing** (you absolutely have to, if you forget this you'll have to play the mission again!) by clicking `Save debriefing` (not `Save track`!), and save the file to the *Saved Games\DCS[.openbeta]\liberation_debriefings* folder (i.e. in *C:\Users\USER\Saved Games\DCS[.openbeta]\liberation_debriefings\debriefing.log*). 
+To submit the mission results to the application, you **have to save mission debriefing** (you absolutely have to, if you forget this you'll have to play the mission again!) by clicking `Save debriefing` (not `Save track`!), and save the file to the *Saved Games\DCS[.openbeta]\liberation_debriefings* folder (i.e. in *C:\Users\USER\Saved Games\DCS[.openbeta]\liberation_debriefings\debriefing.log*). Note this is not the default folder which DCS present when you click on that button, you have to navigate back one directory and enter **liberation_debriefings**.
 
 ### Multiplayer
 After you complete the mission, you should go into the slots selectio screen and reload the mission again. **If you don't do this DCS will not generate correct debriefing!** Locate *debrief.log* file which was saved automatically to the **Saved Games\DCS[.openbeta]\Logs**. Copy the file to the *Saved Games\DCS[.openbeta]\liberation_debriefings* folder (i.e. in *C:\Users\USER\Saved Games\DCS[.openbeta]\liberation_debriefings\debriefing.log*). 
 
 Application will detect the new or modified file (you can use one file and overwrite it each time) being added to the directory, and use it to calculate operation results and units lost. Budget money will be provided, and new events will be generated, effectively starting new turn. Now you can minimize the DCS and select new operation from the campaign application.
-
-## Clearing the progress and starting a new game
-
-To do this you'll have to close the application, delete *Saved Games\DCS[.openbeta]\liberation_save* and *Saved Games\DCS[.openbeta]\liberation_save_tmp*, and start it anew. `New game` dialog should open up.
