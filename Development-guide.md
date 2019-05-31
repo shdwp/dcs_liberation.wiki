@@ -5,7 +5,7 @@ Code is written pretty badly and poorly documented, so, sorry for that in advanc
 
 `develop` branch is used for development and pre-releases, usually when Release Candidate works well I merge the `develop` back into `master` and push out *Release* build.
 
-### How to:
+## How to:
 1. Clone the repository
 1. Fetch submodules
 1. Verify directory links:
@@ -15,6 +15,11 @@ Code is written pretty badly and poorly documented, so, sorry for that in advanc
 1. Check out `develop` branch. 
 
 And, finally, to actually run application from source files, you would need to execute `__init__.py` and provide a few arguments: User profile "Saved Games" directory location (usually `%UserProfile%\Saved Games`), application version (for the logs and save compatibility check, just use `dev` for development) and `--stdout` (so that debug output would go into console).
+
+## Making a release
+* You need [pyinstaller.exe](https://www.pyinstaller.org/) in the `$PATH` for `mkrelease.py` to work.
+
+Run `mkrelease.py` from the root folder, it will prompt you for version number, and package up everything into zip file under `./build` folder.
 
 ### Required arguments:
 * Saved Games path. Usually `%UserProfile%\Saved Games`
@@ -34,9 +39,3 @@ And, finally, to actually run application from source files, you would need to e
 
 ### Other `resources` files:
 * `default_options.lua` - default `options` file for missions. 
-
-## Making a release
-* You need [pyinstaller.exe](https://www.pyinstaller.org/) in the `$PATH` for `mkrelease.py` to work.
-
-Run `mkrelease.py` from the root folder, it will prompt you for version number, and package up everything into zip file under `./build` folder.
-
