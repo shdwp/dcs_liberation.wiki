@@ -2,6 +2,7 @@
 
 ### Notice
 Code is written pretty badly and poorly documented, so, sorry for that in advance.
+
 `develop` branch is used for development and pre-releases, usually when Release Candidate works well I merge the `develop` back into `master` and push out *Release* build.
 
 ### How to:
