@@ -17,7 +17,7 @@ Code is written pretty badly and poorly documented, so, sorry for that in advanc
 And, finally, to actually run application from source files, you would need to execute `__init__.py` and provide a few arguments: User profile "Saved Games" directory location (usually `%UserProfile%\Saved Games`), application version (for the logs and save compatibility check, just use `dev` for development) and `--stdout` (so that debug output would go into console).
 
 ## Making a release
-* You need [pyinstaller.exe](https://www.pyinstaller.org/) in the `$PATH` for `mkrelease.py` to work.
+* You need [pyinstaller.exe](https://www.pyinstaller.org/) in the `$PATH` for `mkrelease.py` (in `resources/tools`) to work.
 
 Run `mkrelease.py` from the root folder, it will prompt you for version number, and package up everything into zip file under `./build` folder.
 
