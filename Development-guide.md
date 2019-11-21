@@ -5,6 +5,12 @@ Code is written pretty badly and poorly documented, so, sorry for that in advanc
 
 `develop` branch is used for development and pre-releases, usually when Release Candidate works well I merge the `develop` back into `master` and push out *Release* build.
 
+`qt_ui` branch is a work in progress rework of the project. See the last part of this page to get started with this branch.
+
+***
+
+# Develop Branch
+
 ## How to:
 1. Clone the repository
 1. Fetch submodules
@@ -39,3 +45,19 @@ Run `mkrelease.py` from the root folder, it will prompt you for version number, 
 
 ### Other `resources` files:
 * `default_options.lua` - default `options` file for missions. 
+
+***
+
+# Qt UI Branch:
+
+**Install Python 3.7+**
+
+To get started and launch the app :
+1. Clone the repository, and the qt_ui branch
+1. Run `pip install requirement.txt` to install dependencies
+1. Run the file main.py with the following settings: 
+
+![image](https://user-images.githubusercontent.com/2546901/69377416-898f4e80-0cac-11ea-8202-9d7e57a689ed.png)
+
+
+
