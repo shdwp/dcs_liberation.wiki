@@ -13,12 +13,9 @@ Code is written pretty badly and poorly documented, so, sorry for that in advanc
 
 ## How to:
 1. Clone the repository
-1. Fetch submodules
-1. Verify directory links:
-  1. `./dcs` should point to `./submodules/dcs`
-  1. `./resources/tools/dcs` should point to `./submodules/dcs`
 1. Copy DCS loadout files from release bundle `./resources/payloads` (originally they were scattered around DCS folder)
 1. Check out `develop` branch. 
+1. Verify requirements are installed (`pip install -r requirements.txt`)
 
 And, finally, to actually run application from source files, you would need to execute `__init__.py` and provide a few arguments: User profile "Saved Games" directory location (usually `%UserProfile%\Saved Games`), application version (for the logs and save compatibility check, just use `dev` for development) and `--stdout` (so that debug output would go into console).
 
